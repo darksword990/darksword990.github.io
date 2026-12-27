@@ -1,0 +1,97 @@
+/* Widths are in percent so the page fits different screens. */
+
+@media screen {
+  body {
+    font-family: Arial, sans-serif;
+    color: black;
+    background-color: white;
+    margin: 0px;
+  }
+
+  header {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .light:link, .light:visited {
+    color: white;
+  }
+
+  section {
+    padding: 20px;
+    margin-left: 5%;
+    margin-right: 5%;
+    border: 1px solid gray;
+  }
+
+  h2 {
+    color: navy;
+  }
+
+  table {
+    width: 100%;
+  }
+
+  .scroll {
+    overflow: auto;
+  }
+
+  .card {
+    border: 1px solid gray;
+    padding: 10px;
+    margin-top: 10px;
+  }
+
+  .button, .button:link, .button:visited {
+    background-color: navy;
+    color: white;
+    border: 2px solid navy;
+    padding: 8px;
+    text-decoration: none;
+  }
+
+  .button:hover {
+    background-color: blue;
+  }
+
+  .menu-button {
+    background-color: white;
+    color: navy;
+    border: 2px solid white;
+    padding: 8px;
+    font-weight: bold;
+  }
+
+  .here {
+    color: green;
+    font-size: 14px;
+  }
+
+  #no-result {
+    color: red;
+  }
+
+  dt {
+    font-weight: bold;
+  }
+
+  .field {
+    width: 90%;
+  }
+
+  footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+}
+
+@media print {
+  body {
+    color: black;
+    font-size: 12px;
+  }
+}
