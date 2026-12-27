@@ -2,6 +2,8 @@
 
 Individual project for Web Technologies (IT301), University of Management and Technology.
 
+**Live website:** https://darksword990.github.io
+
 ## How to run
 
 No installation is needed. Download the project folder and open `index.html` in a web browser.
